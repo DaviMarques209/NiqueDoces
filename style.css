@@ -1,0 +1,242 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Pacifico&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&family=Chewy&display=swap');
+
+*{ 
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 152%;
+    background: linear-gradient(
+        180deg,
+        rgba(255, 247, 200, 1) 0%,
+        rgba(255, 253, 248, 1) 54%,
+        rgba(255, 214, 229, 1) 100%
+    );
+    
+}
+
+#topo{
+    background-color: #fcedfc;
+    border-radius: 2rem;
+    margin-top: 1rem;
+    margin-left: 4rem;
+    margin-right: 4rem;
+    padding: .4rem;
+    margin-bottom: 2rem;
+}
+
+.logo img{
+    position:relative;
+    width: 2.5rem;;
+    object-fit: cover;
+}
+
+.navbar{
+    display: flex;
+    gap: 25rem;
+    margin-left: 2rem;
+}
+
+.menu{
+    display: flex;
+    gap: 2rem;
+    margin-top: 0.5rem;
+    height: 2rem;
+}
+
+.menu a{
+    text-decoration: none;
+    color: #F7B14A;
+    font-weight: 500;
+    font-family: 'Pacifico', cursive;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    border-radius: 1rem;
+}
+
+.menu a:hover{
+    background-color: #F7B14A;
+    color: #FFFFFF;
+    transition: all 0.2s ease-in-out;
+}
+
+#home{
+    margin-bottom: 5rem;
+}
+
+
+.titulo-principal{
+    text-align: center;
+    font-size: 4rem;
+    color: #333333;
+    font-family:'Quicksand', sans-serif;
+    margin-bottom: 5rem;
+}
+
+.contatos{
+    margin-top: 10rem;
+    margin-bottom: 8rem;
+}
+
+.contatos h4{
+    font-family: 'Quicksand', sans-serif;
+    margin-bottom: 1.5rem;
+    margin-left: 4.5rem;
+}
+
+.contatos a{
+    text-decoration: none;
+    color: #F7B14A;
+    font-weight: 500;
+    font-family: 'Pacifico', cursive;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    border-radius: 1rem;
+    margin-left: 4.5rem;
+}
+
+.contatos a:hover{
+     background-color: #F7B14A;
+    color: #FFFFFF;
+    transition: all 0.3s ease-in-out;
+}
+
+.hero img{
+    position: relative;
+    top: .4rem;
+    width: 2%;
+}
+
+.tabela-doces{
+    margin-bottom: 4rem;
+}
+
+#tabela-doces h2{
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #333333;
+    font-family:'Quicksand', sans-serif;
+    font-size: 2rem;    
+}
+
+.grid-doces{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 4rem;
+    margin-bottom: 2rem;
+    margin-left: 2rem;
+    margin-right: 2rem;
+}
+
+.doce{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.doce h3{
+    font-family:'Chewy', cursive;
+    font-weight: 500;
+    color: #555555;
+    text-align: center;
+}
+
+
+.doce img{
+    position: relative;
+    margin-left: 7rem;
+    margin-right: 6rem;
+    width: 10rem;
+    border: 0.5rem solid #ffe6f2;
+    border-radius: 1rem;
+}
+
+.checkbox-doce {
+    margin-top: 1rem;
+  margin-left: 6rem;  
+  appearance: none;       
+  width:  15px;
+  height: 15px;
+  border: 2px solid #fab956;
+  border-radius: 50%;     
+  cursor: pointer;
+}
+
+.checkbox-doce:checked {
+  background-color: #F7B14A;
+}
+
+.quantidade-doce{
+  margin-left: 6rem; 
+  width: 50%;  
+  padding: 5px;
+  border: none;             
+  border-bottom: 2px solid #fac8cc; 
+  background-color:#fcedfc; 
+  outline: none;           
+  border-radius: 0; 
+}
+
+.doce p{
+    text-align: center;
+    font-family:'Chewy', cursive;
+    color: #555555;
+}
+
+.pedido{
+    display: flex;
+    flex-direction: column;
+    place-items: center;
+    gap: 2rem;
+}
+
+.pedido p{
+    font-family:'Chewy', cursive;
+    font-weight: 500;
+    color: #555555;
+}
+
+.pedido #total{
+    font-weight: 800;
+}
+
+.pedido button {
+    font-size: 1rem;
+    color: #F7B14A;
+    font-weight: 500;
+    font-family: 'Pacifico', cursive;
+    padding: 0.3rem 3rem;  
+    border-radius: 1rem;
+    background-color: #fcedfc;
+    border: none;    
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.pedido button:hover {
+    background-color: #F7B14A;
+    color: #FFFFFF;
+}
+
+.sobre-nos{
+    padding-bottom: 2rem;
+}
+
+#sobre-nos h2{
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #333333;
+    font-family:'Quicksand', sans-serif;
+    font-size: 2rem;
+}
+
+#sobre-nos p{
+    text-align: center;
+   font-family: 'Chewy', cursive;
+   color: #555555;
+}

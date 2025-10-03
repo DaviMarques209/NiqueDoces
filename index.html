@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsividade.css">
+    <title>Nique Doces</title>
+</head>
+<body>
+  <header id="topo">
+    <nav class="navbar">
+      <div class="logo">
+        <img src="logo.jpg" alt="Logo">
+      </div>
+
+      <div class="menu">
+        <a href="#home">Home</a>
+        <a href="#tabela-doces">Doces</a>
+        <a href="#sobre-nos">Sobre nós</a>
+      </div>
+    </nav>
+</header>
+  
+    <main id="home" class="hero">
+      <h1 class="titulo-principal">Nique Doces</h1>
+      <div class="contatos">
+        <h4>Contatos</h4>
+        <a href="https://wa.me/556293907641" target="_blank" class="contato-whatsapp">
+          <img src="whats.png" alt="whatsapp"> Whatsapp
+        </a>
+        <a href="https://instagram.com/nique_doces" target="_blank" class="contato-instagram">
+          <img src="insta.png" alt="instagram"> Instagram
+        </a>
+      </div>
+    </main>
+
+    <section id="tabela-doces" class="tabela-doces">
+  <h2>Tabela de Doces</h2>
+  <div class="grid-doces">
+
+    <div class="doce" data-nome="Bombom Mousse de Maracujá">
+      <h3>Bombom de Mousse de Maracujá</h3>
+      <img src="maracuja.jpg" alt="Bombom Mousse de Maracujá">
+      <label>
+        <input type="checkbox" class="checkbox-doce" data-preco="5">
+        Quero este doce
+      </label>
+      <input type="number" class="quantidade-doce" min="0" value="1">
+      <p>Preço: R$ 5,00</p>
+    </div>
+
+    <div class="doce" data-nome="Bombom de Brigadeiro">
+      <h3>Bombom de Brigadeiro</h3>
+      <img src="brigadeiro.jpg" alt="Bombom de Brigadeiro">
+      <label>
+        <input type="checkbox" class="checkbox-doce" data-preco="5">
+        Quero este doce
+      </label>
+      <input type="number" class="quantidade-doce" min="0" value="1">
+      <p>Preço: R$ 5,00</p>
+    </div>
+
+    <div class="doce" data-nome="Bombom de Coco">
+      <h3>Bombom de Coco</h3>
+      <img src="coco.jpg" alt="Bombom de Coco">
+      <label>
+        <input type="checkbox" class="checkbox-doce" data-preco="5">
+        Quero este doce
+      </label>
+      <input type="number" class="quantidade-doce" min="0" value="1">
+      <p>Preço: R$ 5,00</p>
+    </div>
+
+    <div class="doce" data-nome="Bombom de Leite Ninho">
+      <h3>Bombom de Leite Ninho</h3>
+      <img src="leite-ninho.jpg" alt="Bombom de Leite Ninho">
+      <label>
+        <input type="checkbox" class="checkbox-doce" data-preco="5">
+        Quero este doce
+      </label>
+      <input type="number" class="quantidade-doce" min="0" value="1">
+      <p>Preço: R$ 5,00</p>
+    </div>
+
+  </div>
+<div class="pedido">
+  <p>Subtotal: <span id="total">R$ 0,00</span></p>
+
+  <button id="fazer-pedido" data-telefone="556293907641">Faça seu pedido</button>
+  </div>
+</section>
+
+  <section id="sobre-nos" class="sobre-nos">
+    <h2>Doces que derretem o coração</h2>
+    <p>
+      Todos os meus bombons são feitos de forma artesanal, com ingredientes de
+      qualidade e muito cuidado em cada etapa. O resultado? Doces que são lindos
+      por fora e deliciosos por dentro.
+    </p>
+  </section>
+</body>
+    <script src="index.js"></script>
+</body>
+</html>
